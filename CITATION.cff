@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Robust GNSS/IMU Navigation in Urban Canyons via XGBoost-Guided Factor Graph Optimization"
+type: software
+authors:
+  - given-names: Rojan
+    family-names: Roshankar
+  - given-names: Mohammad
+    family-names: Pourshahabadi
+  - given-names: Amin
+    family-names: Akbari Tochaei
+  - given-names: Helena
+    family-names: Hirvaskoski
+date-released: 2026-12-02
+repository-code: "https://github.com/MohammadPourshahabadi/robust-gnss-imu-navigation"
+keywords:
+  - GNSS/IMU integration
+  - factor graph optimization
+  - XGBoost
+  - jamming
+  - spoofing
+  - urban canyon positioning

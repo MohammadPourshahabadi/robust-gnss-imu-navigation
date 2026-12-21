@@ -1,0 +1,6 @@
+# Dataset (download with scripts/download_data.py)
+data/UrbanNavDataset/
+# Results written by the notebook
+outputs/
+__pycache__/
+.ipynb_checkpoints/
